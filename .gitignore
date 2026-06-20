@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+*.csv
+ad_report*
+.venv/
+venv/
+node_modules/
